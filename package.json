@@ -11,7 +11,7 @@
   "dependencies": {
     "@expo/vector-icons": "^15.1.1",
     "@google/generative-ai": "^0.24.1",
-    "@react-navigation/native": "^7.5.1",
+    "@react-navigation/native": "^7.1.8",
     "@shopify/flash-list": "2.0.2",
     "clsx": "^2.1.1",
     "date-fns": "^4.4.0",
