@@ -139,7 +139,6 @@ export default function WalletScreen() {
                         </View>
                     );
                 }}
-                estimatedItemSize={80}
                 getItemType={(item) => (typeof item === 'string' ? 'header' : 'row')}
                 contentContainerStyle={{ paddingBottom: 20 }}
             />
