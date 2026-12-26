@@ -1,6 +1,8 @@
 
+import { createMMKV } from 'react-native-mmkv';
+
 // High-performance synchronous storage
-export const storage = new MMKV();
+export const storage = createMMKV();
 
 export const StorageService = {
     getString: (key: string): string | undefined => {
@@ -21,7 +23,7 @@ export const StorageService = {
     },
 
     delete: (key: string): void => {
-        storage.delete(key);
+        storage.remove(key);
     },
 
     clear: (): void => {
